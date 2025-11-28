@@ -1,0 +1,36 @@
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environment
+.venv/
+env/
+venv/
+
+# VS Code settings
+.vscode/
+
+# Docker stuff
+*.log
+docker-image.tar
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Python package builds
+build/
+dist/
+*.egg-info/
+
+# Environment files
+*.env
+
+# Flask instance folder
+instance/
+
+# Byte-compiled / optimized files
+*.py[cod]
+*$py.class
